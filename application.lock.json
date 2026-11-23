@@ -1,20 +1,20 @@
 {
-  "id" : "app-data-import-1.1.0-SNAPSHOT.100200000004217",
+  "id" : "app-data-import-1.1.0-SNAPSHOT.100200000004227",
   "name" : "app-data-import",
-  "version" : "1.1.0-SNAPSHOT.100200000004217",
+  "version" : "1.1.0-SNAPSHOT.100200000004227",
   "description" : "Data import application",
   "modules" : [ {
-    "id" : "mod-data-import-3.5.0-SNAPSHOT.2078",
+    "id" : "mod-data-import-3.5.0-SNAPSHOT.2091",
     "name" : "mod-data-import",
-    "version" : "3.5.0-SNAPSHOT.2078"
+    "version" : "3.5.0-SNAPSHOT.2091"
   }, {
-    "id" : "mod-source-record-manager-4.1.0-SNAPSHOT.2280",
+    "id" : "mod-source-record-manager-4.1.0-SNAPSHOT.2283",
     "name" : "mod-source-record-manager",
-    "version" : "4.1.0-SNAPSHOT.2280"
+    "version" : "4.1.0-SNAPSHOT.2283"
   }, {
-    "id" : "mod-di-converter-storage-2.6.0-SNAPSHOT.2180",
+    "id" : "mod-di-converter-storage-2.6.0-SNAPSHOT.2183",
     "name" : "mod-di-converter-storage",
-    "version" : "2.6.0-SNAPSHOT.2180"
+    "version" : "2.6.0-SNAPSHOT.2183"
   } ],
   "uiModules" : [ {
     "id" : "folio_data-import-11.0.1099000000000429",
@@ -43,7 +43,7 @@
     "preRelease" : "only"
   } ],
   "moduleDescriptors" : [ {
-    "id" : "mod-data-import-3.5.0-SNAPSHOT.2078",
+    "id" : "mod-data-import-3.5.0-SNAPSHOT.2091",
     "name" : "Data Import Module",
     "requires" : [ {
       "id" : "source-manager-job-executions",
@@ -276,7 +276,7 @@
       "visible" : false
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-data-import:3.5.0-SNAPSHOT.2078",
+      "dockerImage" : "folioci/mod-data-import:3.5.0-SNAPSHOT.2091",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
@@ -393,7 +393,7 @@
       }
     }
   }, {
-    "id" : "mod-source-record-manager-4.1.0-SNAPSHOT.2280",
+    "id" : "mod-source-record-manager-4.1.0-SNAPSHOT.2283",
     "name" : "Source Record Manager Module",
     "requires" : [ {
       "id" : "instance-date-types",
@@ -772,7 +772,7 @@
       }
     },
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-source-record-manager:4.1.0-SNAPSHOT.2280",
+      "dockerImage" : "folioci/mod-source-record-manager:4.1.0-SNAPSHOT.2283",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
@@ -826,7 +826,7 @@
       }
     }
   }, {
-    "id" : "mod-di-converter-storage-2.6.0-SNAPSHOT.2180",
+    "id" : "mod-di-converter-storage-2.6.0-SNAPSHOT.2183",
     "name" : "Data Import Converter Storage",
     "requires" : [ {
       "id" : "users",
@@ -1224,7 +1224,7 @@
       "visible" : false
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-di-converter-storage:2.6.0-SNAPSHOT.2180",
+      "dockerImage" : "folioci/mod-di-converter-storage:2.6.0-SNAPSHOT.2183",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
