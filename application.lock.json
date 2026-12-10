@@ -1,12 +1,12 @@
 {
-  "id" : "app-data-import-1.1.0-SNAPSHOT.100200000004250",
+  "id" : "app-data-import-1.1.0-SNAPSHOT.100200000004251",
   "name" : "app-data-import",
-  "version" : "1.1.0-SNAPSHOT.100200000004250",
+  "version" : "1.1.0-SNAPSHOT.100200000004251",
   "description" : "Data import application",
   "modules" : [ {
-    "id" : "mod-source-record-manager-4.1.0-SNAPSHOT.2318",
+    "id" : "mod-source-record-manager-4.1.0-SNAPSHOT.2321",
     "name" : "mod-source-record-manager",
-    "version" : "4.1.0-SNAPSHOT.2318"
+    "version" : "4.1.0-SNAPSHOT.2321"
   }, {
     "id" : "mod-data-import-3.5.0-SNAPSHOT.2096",
     "name" : "mod-data-import",
@@ -393,7 +393,7 @@
       }
     }
   }, {
-    "id" : "mod-source-record-manager-4.1.0-SNAPSHOT.2318",
+    "id" : "mod-source-record-manager-4.1.0-SNAPSHOT.2321",
     "name" : "Source Record Manager Module",
     "requires" : [ {
       "id" : "instance-date-types",
@@ -772,7 +772,7 @@
       }
     },
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-source-record-manager:4.1.0-SNAPSHOT.2318",
+      "dockerImage" : "folioci/mod-source-record-manager:4.1.0-SNAPSHOT.2321",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
