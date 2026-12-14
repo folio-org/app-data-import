@@ -1,16 +1,16 @@
 {
-  "id" : "app-data-import-1.1.0-SNAPSHOT.100200000004251",
+  "id" : "app-data-import-1.1.0-SNAPSHOT.100200000004257",
   "name" : "app-data-import",
-  "version" : "1.1.0-SNAPSHOT.100200000004251",
+  "version" : "1.1.0-SNAPSHOT.100200000004257",
   "description" : "Data import application",
   "modules" : [ {
-    "id" : "mod-source-record-manager-4.1.0-SNAPSHOT.2321",
-    "name" : "mod-source-record-manager",
-    "version" : "4.1.0-SNAPSHOT.2321"
-  }, {
-    "id" : "mod-data-import-3.5.0-SNAPSHOT.2096",
+    "id" : "mod-data-import-3.5.0-SNAPSHOT.2101",
     "name" : "mod-data-import",
-    "version" : "3.5.0-SNAPSHOT.2096"
+    "version" : "3.5.0-SNAPSHOT.2101"
+  }, {
+    "id" : "mod-source-record-manager-4.1.0-SNAPSHOT.2324",
+    "name" : "mod-source-record-manager",
+    "version" : "4.1.0-SNAPSHOT.2324"
   }, {
     "id" : "mod-di-converter-storage-2.6.0-SNAPSHOT.2188",
     "name" : "mod-di-converter-storage",
@@ -43,7 +43,7 @@
     "preRelease" : "only"
   } ],
   "moduleDescriptors" : [ {
-    "id" : "mod-data-import-3.5.0-SNAPSHOT.2096",
+    "id" : "mod-data-import-3.5.0-SNAPSHOT.2101",
     "name" : "Data Import Module",
     "requires" : [ {
       "id" : "source-manager-job-executions",
@@ -276,7 +276,7 @@
       "visible" : false
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-data-import:3.5.0-SNAPSHOT.2096",
+      "dockerImage" : "folioci/mod-data-import:3.5.0-SNAPSHOT.2101",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
@@ -393,7 +393,7 @@
       }
     }
   }, {
-    "id" : "mod-source-record-manager-4.1.0-SNAPSHOT.2321",
+    "id" : "mod-source-record-manager-4.1.0-SNAPSHOT.2324",
     "name" : "Source Record Manager Module",
     "requires" : [ {
       "id" : "instance-date-types",
@@ -772,7 +772,7 @@
       }
     },
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-source-record-manager:4.1.0-SNAPSHOT.2321",
+      "dockerImage" : "folioci/mod-source-record-manager:4.1.0-SNAPSHOT.2324",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
