@@ -1,13 +1,9 @@
 {
-  "id" : "app-data-import-1.1.0-SNAPSHOT.100200000004258",
+  "id" : "app-data-import-1.1.0-SNAPSHOT.100200000004263",
   "name" : "app-data-import",
-  "version" : "1.1.0-SNAPSHOT.100200000004258",
+  "version" : "1.1.0-SNAPSHOT.100200000004263",
   "description" : "Data import application",
   "modules" : [ {
-    "id" : "mod-di-converter-storage-2.6.0-SNAPSHOT.2193",
-    "name" : "mod-di-converter-storage",
-    "version" : "2.6.0-SNAPSHOT.2193"
-  }, {
     "id" : "mod-data-import-3.5.0-SNAPSHOT.2101",
     "name" : "mod-data-import",
     "version" : "3.5.0-SNAPSHOT.2101"
@@ -15,11 +11,15 @@
     "id" : "mod-source-record-manager-4.1.0-SNAPSHOT.2324",
     "name" : "mod-source-record-manager",
     "version" : "4.1.0-SNAPSHOT.2324"
+  }, {
+    "id" : "mod-di-converter-storage-2.6.0-SNAPSHOT.2193",
+    "name" : "mod-di-converter-storage",
+    "version" : "2.6.0-SNAPSHOT.2193"
   } ],
   "uiModules" : [ {
-    "id" : "folio_data-import-11.0.1099000000000429",
+    "id" : "folio_data-import-11.0.1099000000000432",
     "name" : "folio_data-import",
-    "version" : "11.0.1099000000000429"
+    "version" : "11.0.1099000000000432"
   }, {
     "id" : "folio_plugin-find-import-profile-10.0.1099000000000108",
     "name" : "folio_plugin-find-import-profile",
@@ -1268,7 +1268,7 @@
     "replaces" : [ "mod-data-import-converter-storage" ]
   } ],
   "uiModuleDescriptors" : [ {
-    "id" : "folio_data-import-11.0.1099000000000429",
+    "id" : "folio_data-import-11.0.1099000000000432",
     "name" : "Data Import manager",
     "requires" : [ {
       "id" : "data-import",
